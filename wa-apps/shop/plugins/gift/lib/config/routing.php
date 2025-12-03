@@ -11,4 +11,9 @@ return [
         'module' => 'frontend',
         'action' => 'spin'
     ],
+    'gift/mail/' => [
+        'plugin' => 'gift',
+        'module' => 'frontend',
+        'action' => 'mail'
+    ],
 ];

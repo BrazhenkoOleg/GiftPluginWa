@@ -118,6 +118,39 @@ $(function() {
             btn.prop('disabled',false).text("Крутить");
         });
     });
+
+    var $form = $('#gift-email-form');
+    var $status = $('#gift-email-status');
+
+    $form.on('submit', function(e) {
+        e.preventDefault();
+        $status.hide();
+
+        var email = $form.find('input[name="email"]').val();
+        var product_id = $form.find('input[name="product_id"]').val();
+
+        $.ajax({
+            url: "/wa/shop/gift/mail/",
+            method: "POST",
+            data: {
+                'email': email,
+                'product_id': product_id
+            },
+            dataType: "json",
+            success: function(resp) {
+                if (resp.status === 'ok') {
+                    $status.text("Отправлено!").fadeIn().delay(1500).fadeOut();
+                    $form.trigger('reset');
+                } else {
+                    $status.text("Ошибка: " + resp.errors).fadeIn();
+                }
+            },
+            error: function(xhr) {
+                console.log("AJAX error:", xhr.responseText);
+                $status.text("Ошибка при отправке.").fadeIn();
+            }
+        });
+    });
 });
 </script>
 {/literal}

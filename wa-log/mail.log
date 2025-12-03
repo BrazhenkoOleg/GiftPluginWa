@@ -1,0 +1,657 @@
+
+2025-12-03 21:07:15 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(34): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:08:19 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(34): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:12:48 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(34): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:13:47 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(34): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:14:00 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(34): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:15:08 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(34): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:28:23 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(39): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:31:41 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(39): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:31:46 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(39): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:31:49 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(39): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:32:20 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(39): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:42:32 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Подтвердите регистрацию на сайте localhost/wa"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-system\verification\classes\waVerificationChannelEmail.class.php(437): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\verification\classes\waVerificationChannelEmail.class.php(412): waVerificationChannelEmail->send(Array, '\xD0\x9F\xD0\xBE\xD0\xB4\xD1\x82\xD0\xB2\xD0\xB5\xD1\x80\xD0...', '<p>\xD0\x97\xD0\xB4\xD1\x80\xD0\xB0\xD0\xB2\xD1\x81...')
+#7 D:\xampp\htdocs\wa\wa-system\verification\classes\waVerificationChannelEmail.class.php(174): waVerificationChannelEmail->sendMessage(Array, '\xD0\x9F\xD0\xBE\xD0\xB4\xD1\x82\xD0\xB2\xD0\xB5\xD1\x80\xD0...', '<p>\xD0\x97\xD0\xB4\xD1\x80\xD0\xB0\xD0\xB2\xD1\x81...')
+#8 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\template\webasystSettingsTemplateCheckSending.controller.php(109): waVerificationChannelEmail->sendSignUpConfirmationMessage(Array, Array)
+#9 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\template\webasystSettingsTemplateCheckSending.controller.php(19): webasystSettingsTemplateCheckSendingController->sendMessages(Array, 'brazhenko.oleg@...')
+#10 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): webasystSettingsTemplateCheckSendingController->execute()
+#11 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#12 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#13 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(webasystSettingsTemplateCheckSendingController), NULL)
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settingsTemplat...', NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#16 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#17 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#18 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#19 {main}
+
+2025-12-03 21:42:34 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Подтвердите регистрацию на сайте localhost/wa"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-system\verification\classes\waVerificationChannelEmail.class.php(437): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\verification\classes\waVerificationChannelEmail.class.php(412): waVerificationChannelEmail->send(Array, '\xD0\x9F\xD0\xBE\xD0\xB4\xD1\x82\xD0\xB2\xD0\xB5\xD1\x80\xD0...', '<p>\xD0\x97\xD0\xB4\xD1\x80\xD0\xB0\xD0\xB2\xD1\x81...')
+#7 D:\xampp\htdocs\wa\wa-system\verification\classes\waVerificationChannelEmail.class.php(174): waVerificationChannelEmail->sendMessage(Array, '\xD0\x9F\xD0\xBE\xD0\xB4\xD1\x82\xD0\xB2\xD0\xB5\xD1\x80\xD0...', '<p>\xD0\x97\xD0\xB4\xD1\x80\xD0\xB0\xD0\xB2\xD1\x81...')
+#8 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\template\webasystSettingsTemplateCheckSending.controller.php(109): waVerificationChannelEmail->sendSignUpConfirmationMessage(Array, Array)
+#9 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\template\webasystSettingsTemplateCheckSending.controller.php(19): webasystSettingsTemplateCheckSendingController->sendMessages(Array, 'brazhenko.oleg@...')
+#10 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): webasystSettingsTemplateCheckSendingController->execute()
+#11 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#12 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#13 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(webasystSettingsTemplateCheckSendingController), NULL)
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settingsTemplat...', NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#16 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#17 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#18 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#19 {main}
+
+2025-12-03 21:46:11 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(38): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:48:42 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Connection could not be established with host app.debugmail.io [ #0]
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\StreamBuffer.php(64): Swift_Transport_StreamBuffer->_establishSocketConnection()
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(115): Swift_Transport_StreamBuffer->initialize(Array)
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(38): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:56:20 127.0.0.1
+Error sending email from "noreply@webasyst.com" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(35): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:56:22 127.0.0.1
+Error sending email from "noreply@webasyst.com" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(37): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:59:14 127.0.0.1
+Error sending email from "noreply@webasyst.com" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(35): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 21:59:14 127.0.0.1
+Error sending email from "noreply@webasyst.com" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(37): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:00:59 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок от магазина!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(35): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:05:28 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок от магазина!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(35): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:05:57 127.0.0.1
+Error sending email from "john.doe@example.org" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок от магазина!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(35): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:17:50 127.0.0.1
+Error sending email from "user@debugmail.io" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок от магазина!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(35): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:18:53 127.0.0.1
+Error sending email from "user@debugmail.io" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок от магазина!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(35): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:22:52 127.0.0.1
+Error sending email from "87d6a0bd-e57c-435a-afab-9eb4269fdc36@app.debugmail.io" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(48): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:35:10 127.0.0.1
+Error sending email from "myweb1234@mail.ru" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(48): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:37:56 127.0.0.1
+Error sending email from "samanta.grady@ethereal.email" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(48): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:39:24 127.0.0.1
+Error sending email from "samanta.grady@ethereal.email" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(48): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:41:36 127.0.0.1
+Error sending email from "samanta.grady@ethereal.email" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(48): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:42:23 127.0.0.1
+Error sending email from "samanta.grady@ethereal.email" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(48): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
+
+2025-12-03 22:50:10 127.0.0.1
+Error sending email from "samanta.grady@ethereal.email" to "brazhenko.oleg@yandex.ru" with subject "Ваш подарок!"
+Expected response code 220 but got code "", with message ""
+#0 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(291): Swift_Transport_AbstractSmtpTransport->_assertResponseCode('', Array)
+#1 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Transport\AbstractSmtpTransport.php(119): Swift_Transport_AbstractSmtpTransport->_readGreeting()
+#2 D:\xampp\htdocs\wa\wa-system\vendors\swift\classes\Swift\Mailer.php(80): Swift_Transport_AbstractSmtpTransport->start()
+#3 D:\xampp\htdocs\wa\wa-system\mail\waMail.class.php(73): Swift_Mailer->send(Object(waMailMessage), Array)
+#4 D:\xampp\htdocs\wa\wa-system\mail\waMailMessage.class.php(181): waMail->send(Object(waMailMessage))
+#5 D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\lib\controller\shopGiftPluginFrontendMail.controller.php(40): waMailMessage->send()
+#6 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): shopGiftPluginFrontendMailController->execute()
+#7 D:\xampp\htdocs\wa\wa-system\controller\waJsonController.class.php(28): waController->run(NULL)
+#8 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waJsonController->run(NULL)
+#9 D:\xampp\htdocs\wa\wa-apps\shop\lib\classes\shopFrontController.class.php(22): waFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#10 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): shopFrontController->runController(Object(shopGiftPluginFrontendMailController), NULL)
+#11 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute('gift', 'frontend', 'mail')
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(385): waFrontController->dispatch()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(34): waDispatch->dispatchFrontend('shop/gift/mail/')
+#14 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#15 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#16 {main}
