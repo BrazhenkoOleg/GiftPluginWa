@@ -5,5 +5,6 @@ return array (
   'migrate' => true,
   'redirect' => true,
   'brands' => true,
+  'gift' => true,
 );
 //EOF
