@@ -1,0 +1,13 @@
+
+User-agent: *
+# wa mailer mailer/*
+Disallow: /wa/mailer/unsubscribe/
+# wa mailer
+
+
+User-agent: *
+# wa shop shop/*
+Disallow: /wa/shop/my/
+Disallow: /wa/shop/checkout/
+# wa shop
+

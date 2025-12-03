@@ -1,0 +1,23 @@
+
+2025-12-03 01:16:08 127.0.0.1
+Table '(temporary)' is marked as crashed and should be repaired
+## wa-system/database/waDbMysqliAdapter.class.php(513)
+#0 wa-system/database/waDbMysqliAdapter.class.php(211): waDbMysqliAdapter->exception()
+#1 wa-system/database/waModel.class.php(211): waDbMysqliAdapter->schema('wa_log', false)
+#2 wa-system/database/waModel.class.php(166): waModel->describe()
+#3 wa-system/database/waModel.class.php(96): waModel->getFields()
+#4 wa-system/database/waModel.class.php(79): waModel->getMetadata()
+#5 wa-system/webasyst/lib/actions/dashboard/webasystDashboardActivity.action.php(34): waModel->__construct()
+#6 wa-system/webasyst/lib/actions/backend/webasystBackend.actions.php(120): webasystDashboardActivityAction->getLogs(Array, NULL)
+#7 wa-system/webasyst/lib/actions/backend/webasystBackend.actions.php(54): webasystBackendActions->dashboardAction()
+#8 wa-system/controller/waViewActions.class.php(81): webasystBackendActions->defaultAction(NULL)
+#9 wa-system/controller/waViewActions.class.php(107): waViewActions->execute('default')
+#10 wa-system/webasyst/lib/actions/backend/webasystBackend.actions.php(321): waViewActions->run('default')
+#11 wa-system/controller/waFrontController.class.php(299): webasystBackendActions->run(NULL)
+#12 wa-system/controller/waFrontController.class.php(197): waFrontController->runController(Object(webasystBackendActions), NULL)
+#13 wa-system/controller/waFrontController.class.php(84): waFrontController->execute(NULL, 'backend', NULL)
+#14 wa-system/controller/waDispatch.class.php(173): waFrontController->dispatch()
+#15 wa-system/controller/waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst')
+#16 wa-system/waSystem.class.php(614): waDispatch->dispatch()
+#17 index.php(7): waSystem->dispatch()
+#18 {main}

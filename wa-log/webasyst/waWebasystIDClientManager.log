@@ -1,0 +1,500 @@
+
+2025-12-02 02:45:03 127.0.0.1
+Successfully connected to WAID via install.php
+
+2025-12-02 23:56:55 127.0.0.1
+28
+Curl error 28: Connection timed out after 10014 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://www.web...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://www.web...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-02 23:56:55 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-02 23:56:57 127.0.0.1
+28
+Curl error 28: Connection timed out after 10004 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://www.web...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://www.web...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-02 23:56:57 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 04:27:56 127.0.0.1
+28
+Curl error 28: Connection timed out after 10016 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-03 04:27:57 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 04:28:02 127.0.0.1
+28
+Curl error 28: Connection timed out after 10013 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-03 04:28:02 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 05:01:07 127.0.0.1
+28
+Curl error 28: Connection timed out after 10009 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-03 05:01:07 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 06:33:33 127.0.0.1
+28
+Curl error 28: Connection timed out after 10008 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-03 06:33:33 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 10:05:27 127.0.0.1
+7
+Curl error 7: Failed to connect to updates.webasyst.com port 443 after 6 ms: Couldn't connect to server
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-03 10:05:27 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 10:05:35 127.0.0.1
+7
+Curl error 7: Failed to connect to updates.webasyst.com port 443 after 5 ms: Couldn't connect to server
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(44): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(86): installerServicesApi->isBrokenConnection()
+#8 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(64): webasystSettingsEmailAction->getWaSenderHtml(true)
+#9 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(27): webasystSettingsEmailAction->getAvailableTransports()
+#10 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsEmailAction->execute()
+#11 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(86): waViewAction->display()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDefaultViewController.class.php(48): waViewController->executeAction(Object(webasystSettingsEmailAction))
+#13 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): waDefaultViewController->execute()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(46): waController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#17 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settingsEmail', NULL)
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#19 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#20 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#21 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#22 {main}
+
+2025-12-03 10:05:35 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 10:05:40 127.0.0.1
+28
+Curl error 28: Connection timed out after 10001 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(44): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(86): installerServicesApi->isBrokenConnection()
+#8 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(64): webasystSettingsEmailAction->getWaSenderHtml(true)
+#9 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(27): webasystSettingsEmailAction->getAvailableTransports()
+#10 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsEmailAction->execute()
+#11 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(86): waViewAction->display()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDefaultViewController.class.php(48): waViewController->executeAction(Object(webasystSettingsEmailAction))
+#13 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): waDefaultViewController->execute()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(46): waController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#17 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settingsEmail', NULL)
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#19 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#20 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#21 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#22 {main}
+
+2025-12-03 10:05:40 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 10:05:43 127.0.0.1
+28
+Curl error 28: Connection timed out after 10006 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(44): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(86): installerServicesApi->isBrokenConnection()
+#8 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(64): webasystSettingsEmailAction->getWaSenderHtml(true)
+#9 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\email\webasystSettingsEmail.action.php(27): webasystSettingsEmailAction->getAvailableTransports()
+#10 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsEmailAction->execute()
+#11 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(86): waViewAction->display()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waDefaultViewController.class.php(48): waViewController->executeAction(Object(webasystSettingsEmailAction))
+#13 D:\xampp\htdocs\wa\wa-system\controller\waController.class.php(21): waDefaultViewController->execute()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(46): waController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#17 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settingsEmail', NULL)
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#19 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#20 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#21 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#22 {main}
+
+2025-12-03 10:05:43 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 11:31:08 127.0.0.1
+7
+Curl error 7: Failed to connect to updates.webasyst.com port 443 after 74 ms: Couldn't connect to server
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-03 11:31:08 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 11:31:08 127.0.0.1
+28
+Curl error 28: Connection timed out after 10011 milliseconds
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-03 11:31:08 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
+
+2025-12-03 11:34:01 127.0.0.1
+7
+Curl error 7: Failed to connect to updates.webasyst.com port 443 after 6 ms: Couldn't connect to server
+#0 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(548): waNet->handleCurlResponse(false)
+#1 D:\xampp\htdocs\wa\wa-system\file\waNet.class.php(186): waNet->runCurl('https://updates...', 'grant_type=clie...', 'POST', Array, NULL)
+#2 D:\xampp\htdocs\wa\wa-system\waid\waWebasystIDClientManager.class.php(308): waNet->query('https://updates...', 'grant_type=clie...', 'POST')
+#3 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(330): waWebasystIDClientManager->getSystemAccessToken(false)
+#4 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(371): installerServicesApi->getSystemToken(false)
+#5 D:\xampp\htdocs\wa\wa-apps\installer\lib\classes\installerServicesApi.class.php(32): installerServicesApi->getToken(false)
+#6 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(29): installerServicesApi->isConnected()
+#7 D:\xampp\htdocs\wa\wa-system\webasyst\lib\actions\settings\sidebar\webasystSettingsSidebar.action.php(9): webasystSettingsSidebarAction->assignWaTransportBlock()
+#8 D:\xampp\htdocs\wa\wa-system\controller\waViewAction.class.php(188): webasystSettingsSidebarAction->execute()
+#9 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(79): waViewAction->display()
+#10 D:\xampp\htdocs\wa\wa-system\webasyst\lib\layouts\webasystSettings.layout.php(7): waLayout->executeAction('sidebar', Object(webasystSettingsSidebarAction))
+#11 D:\xampp\htdocs\wa\wa-system\layout\waLayout.class.php(148): webasystSettingsLayout->execute()
+#12 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(104): waLayout->display()
+#13 D:\xampp\htdocs\wa\wa-system\controller\waViewController.class.php(47): waViewController->display()
+#14 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(299): waViewController->run(NULL)
+#15 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(197): waFrontController->runController(Object(waDefaultViewController), NULL)
+#16 D:\xampp\htdocs\wa\wa-system\controller\waFrontController.class.php(84): waFrontController->execute(NULL, 'settings', '')
+#17 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(173): waFrontController->dispatch()
+#18 D:\xampp\htdocs\wa\wa-system\controller\waDispatch.class.php(32): waDispatch->dispatchBackend('webasyst/webasy...')
+#19 D:\xampp\htdocs\wa\wa-system\waSystem.class.php(614): waDispatch->dispatch()
+#20 D:\xampp\htdocs\wa\index.php(7): waSystem->dispatch()
+#21 {main}
+
+2025-12-03 11:34:01 127.0.0.1
+array (
+  'method' => 'waWebasystIDClientManager::getSystemAccessToken',
+  'debug' => 
+  array (
+    'headers' => 
+    array (
+    ),
+    'body' => NULL,
+  ),
+)
