@@ -1,0 +1,130 @@
+<style>
+#gift-wheel { max-width: 700px; margin: 20px auto; text-align: center; font-family: Arial, sans-serif; }
+h1 { margin-bottom: 20px; }
+
+#wheel-wrapper { overflow: hidden; border: 1px solid #eee; border-radius: 10px; position: relative; height: 204px; }
+
+#gift-wheel-container { display: flex; gap: 12px; position: absolute; left: 0; top: 0; }
+
+.wheel-item { flex: 0 0 auto; width: 120px; padding: 10px; border: 2px solid #ddd; border-radius: 10px; text-align: center; background: #fafafa; transition: border-color 0.3s, box-shadow 0.3s; }
+.wheel-item img { max-width: 100px; max-height: 100px; }
+.wheel-item.wheel-highlight { border-color: #ff9800; box-shadow: 0 0 15px rgba(255,152,0,0.7); }
+
+#spin-wheel-button { font-size: 18px; padding: 10px 20px; border-radius: 8px; background: #4caf50; color: white; border: none; cursor: pointer; margin-top: 15px; transition: 0.3s; }
+#spin-wheel-button:hover { background: #43a047; }
+
+#wheel-result { display: none; margin-top: 20px; padding: 15px; background: #e3f2fd; border-radius: 8px; }
+
+#gift-email-form input[type="email"] { width: 100%; padding: 8px; margin: 8px 0; border: 1px solid #ccc; border-radius: 6px; }
+#gift-email-form input[type="submit"] { padding: 10px 20px; background: #2196f3; border: none; color: white; border-radius: 6px; cursor: pointer; transition: 0.3s; }
+#gift-email-form input[type="submit"]:hover { background: #1976d2; }
+#gift-email-status { display: none; margin-left: 10px; color: green; }
+</style>
+
+<div id="gift-wheel">
+  <h1>Подарок для вас!</h1>
+  <div id="wheel-wrapper">
+    <div id="gift-wheel-container">
+      {foreach $products as $p}
+      <div class="wheel-item" data-id="{$p.id}" data-name="{$p.name}">
+        {if isset($p.image_path) && $p.image_path}
+          <img src="{$p.image_path}" alt="{$p.name}">
+        {else}
+          <div style="height:100px; display:flex; align-items:center; justify-content:center;">{$p.name}</div>
+        {/if}
+        <div style="margin-top:6px;">{$p.name}</div>
+      </div>
+      {/foreach}
+    </div>
+  </div>
+
+  <button id="spin-wheel-button">Крутить</button>
+
+  <div id="wheel-result">
+    <p style="font-size:18px;">Вы выиграли: <strong id="gift-name" style="color:#d32f2f;"></strong></p>
+    <form id="gift-email-form">
+      <input type="hidden" name="product_id" id="selected-product-id">
+      <input type="email" name="email" placeholder="Ваш email" required>
+      <input type="submit" value="Получить подарок">
+      <span id="gift-email-status">Отправлено!</span>
+    </form>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+{literal}
+<script>
+$(function() {
+    var container = $('#gift-wheel-container');
+    var wrapper = $('#wheel-wrapper');
+    var items = $('.wheel-item');
+    if(items.length === 0) return;
+
+    // дублируем элементы для бесконечного эффекта
+    container.append(container.html());
+
+    var totalItems = items.length;
+    var itemWidth = items.outerWidth(true);
+    var pos = 0;
+
+    function spinWheel(callback) {
+        var winnerIndex = Math.floor(Math.random() * totalItems);
+        var center = wrapper.width()/2 - itemWidth/2;
+        var winnerPos = winnerIndex * itemWidth;
+
+        var duration = 5000;
+        var start = 0;
+        var startPos = pos;
+        var extraRotations = totalItems * itemWidth * 5; // 5 циклов
+        var distance = extraRotations + winnerPos - startPos;
+
+        function animate(timestamp) {
+            if(!start) start = timestamp;
+            var elapsed = timestamp - start;
+            var t = elapsed / duration;
+            if(t>1) t=1;
+
+            // easeOutCubic
+            var progress = 1 - Math.pow(1 - t, 3);
+            var currentPos = startPos + distance * progress;
+
+            // бесконечная лента
+            currentPos = currentPos % (totalItems*itemWidth);
+
+            // плавная установка позиции с учётом центра
+            container.css('transform', 'translateX(' + (center - currentPos) + 'px)');
+
+            // подсветка ближайшего к центру
+            var centerPos = currentPos;
+            items.removeClass('wheel-highlight');
+            items.each(function(i){
+                var itemCenter = i*itemWidth + itemWidth/2;
+                if(Math.abs(itemCenter - centerPos) < itemWidth/2) $(this).addClass('wheel-highlight');
+            });
+
+            if(t < 1) requestAnimationFrame(animate);
+            else {
+                // фиксируем позицию победителя без дерганий
+                pos = winnerPos;
+                container.css('transform','translateX(' + (center - pos) + 'px)');
+                items.removeClass('wheel-highlight');
+                items.eq(winnerIndex).addClass('wheel-highlight');
+                callback(items.eq(winnerIndex));
+            }
+        }
+        requestAnimationFrame(animate);
+    }
+
+    $('#spin-wheel-button').on('click', function() {
+        var btn = $(this);
+        btn.prop('disabled',true).text("Крутим...");
+        spinWheel(function(winner){
+            $('#gift-name').text(winner.data('name'));
+            $('#selected-product-id').val(winner.data('id'));
+            $('#wheel-result').fadeIn();
+            btn.prop('disabled',false).text("Крутить");
+        });
+    });
+});
+</script>
+{/literal}

@@ -1,0 +1,78 @@
+<style>
+    #plugins-settings-form label {
+        display: block;
+        margin-bottom: 5px;
+        cursor: pointer;
+    }
+
+    #plugins-settings-form input[type="checkbox"] {
+        margin-right: 8px;
+    }
+
+    #plugins-settings-form .field.submit {
+        margin-top: 15px;
+    }
+
+    #plugins-settings-form-status {
+        display: none;
+        margin-left: 10px;
+        color: green;
+    }
+
+    /* Подсветка выбранных чекбоксов */
+    #plugins-settings-form .value.is-active {
+        background: rgba(123, 123, 123, 0.1);
+        border-radius: 4px;
+        padding: 2px 4px;
+    }
+</style>
+
+<h1>Подарок для вас — Настройки</h1>
+
+<form id="plugins-settings-form" method="post" action="?plugin=gift&action=saveSettings">
+    {$wa->csrf()}
+
+    <div class="fields-group">
+        <div class="field">
+            <div class="name">Товары для акции</div>
+            <div class="value">
+                {foreach $products as $p}
+                    <label class="{if in_array($p.id, $saved_ids)}is-active{/if}">
+                        <input type="checkbox" name="product_ids[]" value="{$p.id}"
+                            {if in_array($p.id, $saved_ids)}checked{/if}>
+                        {$p.name}
+                    </label>
+                {/foreach}
+                <p class="hint">Выберите товары, которые будут участвовать в акции "Подарок для вас"</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="field submit">
+        <input type="submit" class="button green" value="Сохранить">
+        <span id="plugins-settings-form-status">Сохранено</span>
+    </div>
+</form>
+
+<script type="text/javascript">
+(function($){
+    $("#plugins-settings-form").on('submit', function(e){
+        e.preventDefault();
+        var $form = $(this);
+        $.post($form.attr('action'), $form.serialize(), function(response){
+            console.log(response); // Для отладки
+            if(response && response.status === 'ok') {
+                $("#plugins-settings-form-status").fadeIn(200).delay(1000).fadeOut(200);
+            }
+        }, 'json')
+        .fail(function(jqXHR){
+            console.error("Ошибка AJAX:", jqXHR.responseText);
+        });
+    });
+})(jQuery);
+</script>
+
+
+
+
+
