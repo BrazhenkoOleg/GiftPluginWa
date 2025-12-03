@@ -1,4 +1,4 @@
-<?php /* Smarty version Smarty-3.1.14, created on 2025-12-03 13:21:25
+<?php /* Smarty version Smarty-3.1.14, created on 2025-12-03 13:36:50
          compiled from "D:\xampp\htdocs\wa\wa-apps\shop\plugins\gift\templates\actions\settings\Settings.html" */ ?>
 <?php /*%%SmartyHeaderCode:66875473369302b45dc9b94-89820762%%*/if(!defined('SMARTY_DIR')) exit('no direct access allowed');
 $_valid = $_smarty_tpl->decodeProperties(array (
@@ -7,7 +7,7 @@ $_valid = $_smarty_tpl->decodeProperties(array (
     '693912461537d735823df822970ea28c0019b922' => 
     array (
       0 => 'D:\\xampp\\htdocs\\wa\\wa-apps\\shop\\plugins\\gift\\templates\\actions\\settings\\Settings.html',
-      1 => 1764735814,
+      1 => 1764765287,
       2 => 'file',
     ),
   ),
@@ -15,6 +15,8 @@ $_valid = $_smarty_tpl->decodeProperties(array (
   'function' => 
   array (
   ),
+  'version' => 'Smarty-3.1.14',
+  'unifunc' => 'content_69302b45decdc3_16663866',
   'variables' => 
   array (
     'wa' => 0,
@@ -23,8 +25,6 @@ $_valid = $_smarty_tpl->decodeProperties(array (
     'saved_ids' => 0,
   ),
   'has_nocache_code' => false,
-  'version' => 'Smarty-3.1.14',
-  'unifunc' => 'content_69302b45decdc3_16663866',
 ),false); /*/%%SmartyHeaderCode%%*/?>
 <?php if ($_valid && !is_callable('content_69302b45decdc3_16663866')) {function content_69302b45decdc3_16663866($_smarty_tpl) {?><style>
     #plugins-settings-form label {
@@ -47,7 +47,6 @@ $_valid = $_smarty_tpl->decodeProperties(array (
         color: green;
     }
 
-    /* Подсветка выбранных чекбоксов */
     #plugins-settings-form .value.is-active {
         background: rgba(123, 123, 123, 0.1);
         border-radius: 4px;
@@ -95,7 +94,6 @@ $_smarty_tpl->tpl_vars['p']->_loop = true;
         e.preventDefault();
         var $form = $(this);
         $.post($form.attr('action'), $form.serialize(), function(response){
-            console.log(response); // Для отладки
             if(response && response.status === 'ok') {
                 $("#plugins-settings-form-status").fadeIn(200).delay(1000).fadeOut(200);
             }

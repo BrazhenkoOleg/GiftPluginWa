@@ -60,7 +60,6 @@ $(function() {
     var items = $('.wheel-item');
     if(items.length === 0) return;
 
-    // дублируем элементы для бесконечного эффекта
     container.append(container.html());
 
     var totalItems = items.length;
@@ -75,7 +74,7 @@ $(function() {
         var duration = 5000;
         var start = 0;
         var startPos = pos;
-        var extraRotations = totalItems * itemWidth * 5; // 5 циклов
+        var extraRotations = totalItems * itemWidth * 5;
         var distance = extraRotations + winnerPos - startPos;
 
         function animate(timestamp) {
@@ -84,17 +83,12 @@ $(function() {
             var t = elapsed / duration;
             if(t>1) t=1;
 
-            // easeOutCubic
             var progress = 1 - Math.pow(1 - t, 3);
             var currentPos = startPos + distance * progress;
 
-            // бесконечная лента
             currentPos = currentPos % (totalItems*itemWidth);
-
-            // плавная установка позиции с учётом центра
             container.css('transform', 'translateX(' + (center - currentPos) + 'px)');
 
-            // подсветка ближайшего к центру
             var centerPos = currentPos;
             items.removeClass('wheel-highlight');
             items.each(function(i){
@@ -104,7 +98,6 @@ $(function() {
 
             if(t < 1) requestAnimationFrame(animate);
             else {
-                // фиксируем позицию победителя без дерганий
                 pos = winnerPos;
                 container.css('transform','translateX(' + (center - pos) + 'px)');
                 items.removeClass('wheel-highlight');

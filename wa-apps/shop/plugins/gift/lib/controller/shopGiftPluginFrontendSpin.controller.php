@@ -4,7 +4,6 @@ class shopGiftPluginFrontendSpinController extends waController
 {
     public function execute()
     {
-        // Если запрос на получение товаров
         if (waRequest::get('get_products')) {
             $plugin = wa()->getPlugin('gift');
             $product_ids = $plugin->getProductIds();

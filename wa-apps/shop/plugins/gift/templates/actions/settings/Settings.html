@@ -19,7 +19,6 @@
         color: green;
     }
 
-    /* Подсветка выбранных чекбоксов */
     #plugins-settings-form .value.is-active {
         background: rgba(123, 123, 123, 0.1);
         border-radius: 4px;
@@ -60,7 +59,6 @@
         e.preventDefault();
         var $form = $(this);
         $.post($form.attr('action'), $form.serialize(), function(response){
-            console.log(response); // Для отладки
             if(response && response.status === 'ok') {
                 $("#plugins-settings-form-status").fadeIn(200).delay(1000).fadeOut(200);
             }

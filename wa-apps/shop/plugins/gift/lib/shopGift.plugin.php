@@ -1,7 +1,6 @@
 <?php
 class shopGiftPlugin extends shopPlugin
 {
-    // Получаем массив выбранных product_ids
     public function getProductIds(): array
     {
         $ids = $this->getSettings('product_ids');
@@ -18,7 +17,6 @@ class shopGiftPlugin extends shopPlugin
         return [];
     }
 
-    // Сохраняем product_ids
     public function setProductIds(array $ids): void
     {
         $ids_string = implode(',', $ids);

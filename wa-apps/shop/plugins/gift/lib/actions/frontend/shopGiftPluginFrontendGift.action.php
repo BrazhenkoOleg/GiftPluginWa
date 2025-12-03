@@ -19,11 +19,9 @@ class shopGiftPluginFrontendGiftAction extends waViewAction
                 continue;
             }
 
-            // Получаем основное изображение товара
             if (!empty($p['image_id'])) {
                 $image = $images_model->getById($p['image_id']);
                 if ($image) {
-                    // передаём объект изображения — БЕЗ ошибок
                     $p['image_path'] = shopImage::getUrl($image, '200x200');
                 } else {
                     $p['image_path'] = null;
